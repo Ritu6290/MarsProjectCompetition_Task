@@ -1,0 +1,82 @@
+{
+  "baseUrl": "http://localhost:5003",
+  "credentials": {
+    "email": "ritumahenderkar@gmail.com",
+    "password": "123123"
+  },
+  "education": {
+    "valid": {
+      "university": "Auckland University",
+      "country": "New Zealand",
+      "title": "Associate",
+      "degree": "MBA",
+      "year": "2023"
+    },
+    "validAlt": {
+      "university": "Auckland University",
+      "country": "Australia",
+      "title": "Associate",
+      "degree": "MBA",
+      "year": "2023"
+    },
+    "editedUniversity": "Australian University",
+    "editedTitle": "B.A",
+    "cancelUniversity": "AU",
+    "invalid": {
+      "university": "@@@@#D!#414",
+      "country": "Australia",
+      "title": "Associate",
+      "degree": "MbAaAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "year": "2023"
+    }
+  },
+  "certification": {
+    "valid": {
+      "name": "ISTQB",
+      "from": "Adobe",
+      "year": "2025"
+    },
+    "validAlt": {
+      "name": "ISTQB Advanced level",
+      "from": "ISTQB",
+      "year": "2023"
+    },
+    "editedYear": "2022",
+    "editedYearAlt": "2024",
+    "cancelName": "MSTR",
+    "invalid": [
+      {
+        "name": "12321",
+        "from": "A!@@#$$45",
+        "year": "2024"
+      },
+      {
+        "name": "!@##!1386378",
+        "from": "Very long text",
+        "year": "2024"
+      },
+      {
+        "name": "   ",
+        "from": "   ",
+        "year": "2024"
+      },
+      {
+        "name": "Very long text that exceeds the field limit completely",
+        "from": "Very long text that exceeds the field limit completely",
+        "year": "2024"
+      }
+    ]
+  },
+  "expectedMessages": {
+    "educationAdded": "Education has been added",
+    "educationUpdated": "Education has been updated",
+    "educationDeleted": "Education has been successfully removed",
+    "educationAlreadyExists": "The information is already exist",
+    "pleaseEnterAllFields": "Please enter all fields",
+    "certificationAdded": "has been added to your certifications",
+    "certificationUpdated": "has been updated to your certifications",
+    "certificationDeleted": "has been deleted from your certifications",
+    "certificationAlreadyExists": "This information is already exist",
+    "pleaseEnterCertFields": "Please enter Certification Name, Certification From and Certification Year"
+  }
+}
