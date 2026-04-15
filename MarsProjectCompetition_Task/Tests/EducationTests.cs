@@ -376,7 +376,6 @@ namespace MarsAutomation.Tests
                 _educationPage.GetAlertMessage(),
                 Does.Contain(TestData.ExpectedMessages.EducationDeleted));
         }
-
         [Test]
         [Description("TC_402: Deleted Education record is not visible after browser refresh")]
         public void TC402_DeletedEducation_ShouldNotAppearAfterRefresh()
@@ -392,7 +391,6 @@ namespace MarsAutomation.Tests
                 Is.False,
                 "Deleted record should not be visible after page refresh");
         }
-
         [Test]
         [Description("TC_403: Deleted Education record is not visible after signing in again")]
         public void TC403_DeletedEducation_ShouldNotAppearAfterReLogin()

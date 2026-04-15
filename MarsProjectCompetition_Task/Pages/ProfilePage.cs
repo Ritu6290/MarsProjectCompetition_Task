@@ -9,14 +9,9 @@ namespace MarsAutomation.Pages
         private readonly IWebDriver    _driver;
         private readonly WebDriverWait _wait;
 
-        private IWebElement ProfileLink =>
-            _driver.FindElement(By.XPath("//a[normalize-space()='Profile']"));
-
-        private IWebElement EducationTab =>
-            _driver.FindElement(By.XPath("//a[normalize-space()='Education']"));
-
-        private IWebElement CertificationTab =>
-            _driver.FindElement(By.XPath("//a[normalize-space()='Certifications']"));
+        private IWebElement ProfileLink => _driver.FindElement(By.XPath("//a[normalize-space()='Profile']"));
+        private IWebElement EducationTab => _driver.FindElement(By.XPath("//a[normalize-space()='Education']"));
+        private IWebElement CertificationTab => _driver.FindElement(By.XPath("//a[normalize-space()='Certifications']"));
 
         public ProfilePage(IWebDriver driver)
         {

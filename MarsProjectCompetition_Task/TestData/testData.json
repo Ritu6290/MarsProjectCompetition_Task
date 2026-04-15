@@ -43,7 +43,7 @@
     },
     "editedYear": "2022",
     "editedYearAlt": "2024",
-    "cancelName": "MSTR",
+    "cancelName": "Playwright",
     "invalid": [
       {
         "name": "12321",
@@ -61,8 +61,8 @@
         "year": "2024"
       },
       {
-        "name": "Very long text that exceeds the field limit completely",
-        "from": "Very long text that exceeds the field limit completely",
+        "name": "Very long text that exceeds the text field limit completely",
+        "from": "Very long text that exceeds the text field limit completely",
         "year": "2024"
       }
     ]

@@ -8,24 +8,19 @@ namespace MarsAutomation.Pages
         private readonly IWebDriver _driver;
         private readonly WebDriverWait _wait;
 
-        private IWebElement SignInLink =>
-            _driver.FindElement(By.XPath("//a[normalize-space()='Sign In']"));
+        private IWebElement SignInLink => _driver.FindElement(By.XPath("//a[normalize-space()='Sign In']"));
 
-        private IWebElement EmailField =>
-            _driver.FindElement(By.XPath("//input[@placeholder='Email address']"));
+        private IWebElement EmailField => _driver.FindElement(By.XPath("//input[@placeholder='Email address']"));
 
-        private IWebElement PasswordField =>
-            _driver.FindElement(By.CssSelector("input[placeholder='Password']"));
+        private IWebElement PasswordField => _driver.FindElement(By.CssSelector("input[placeholder='Password']"));
 
-        private IWebElement LoginButton =>
-            _driver.FindElement(By.CssSelector(".ui.teal.fluid.button"));
+        private IWebElement LoginButton => _driver.FindElement(By.CssSelector(".ui.teal.fluid.button"));
 
         public LoginPage(IWebDriver driver)
         {
             _driver = driver;
             _wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
         }
-
 
         public void Login(string email, string password)
         {
