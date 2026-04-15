@@ -17,12 +17,8 @@ namespace MarsAutomation.Pages
         private IWebElement TitleDropdown => driver.FindElement(By.XPath("//select[@name='title']"));
         private IWebElement DegreeInput => driver.FindElement(By.CssSelector("input[placeholder='Degree']"));
         private IWebElement GraduationYearDropdown => driver.FindElement(By.XPath("//select[@name='yearOfGraduation']"));
-
-
         private IWebElement AddButton => driver.FindElement(By.CssSelector("input[value='Add']"));
-
         private IWebElement UpdateButton => driver.FindElement(By.CssSelector("input[value='Update']"));
-
         private IWebElement CancelButton => driver.FindElement(By.CssSelector("input[value='Cancel']"));
         private IWebElement AlertMessage => driver.FindElement(By.XPath("//div[@class='ns-box-inner']"));
 

@@ -9,19 +9,12 @@ namespace MarsAutomation.Pages
         private readonly WebDriverWait _wait;
 
         private IWebElement AddNewButton => _driver.FindElement(By.CssSelector("div[class='ui bottom attached tab segment tooltip-target active'] div[class='ui teal button ']"));
-
         private IWebElement CertNameInput => _driver.FindElement(By.CssSelector("input[placeholder='Certificate or Award']"));
-
         private IWebElement CertFromInput => _driver.FindElement(By.CssSelector("input[placeholder='Certified From (e.g. Adobe)']"));
-
         private IWebElement YearDropdown => _driver.FindElement(By.XPath("//select[@name='certificationYear']"));
-
         private IWebElement AddButton => _driver.FindElement(By.XPath("//input[@value='Add']"));
-
         private IWebElement UpdateButton => _driver.FindElement(By.XPath("//input[@value='Update']"));
-
         private IWebElement CancelButton =>_driver.FindElement(By.XPath("//input[@value='Cancel']"));
-
         private IWebElement AlertMessage => _driver.FindElement(By.XPath( "//div[@class='ns-box-inner']"));
 
         public CertificationPage(IWebDriver driver)
@@ -29,7 +22,6 @@ namespace MarsAutomation.Pages
             _driver = driver;
             _wait   = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
         }
-
 
         public void ClickAddNew() => AddNewButton.Click();
 

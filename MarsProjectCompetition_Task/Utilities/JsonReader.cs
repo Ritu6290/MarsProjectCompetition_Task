@@ -8,7 +8,6 @@ namespace MarsAutomation.Utilities
         public string Email    { get; set; } = string.Empty;
         public string Password { get; set; } = string.Empty;
     }
-
     public class EducationData
     {
         public string University { get; set; } = string.Empty;
@@ -17,7 +16,6 @@ namespace MarsAutomation.Utilities
         public string Degree     { get; set; } = string.Empty;
         public string Year       { get; set; } = string.Empty;
     }
-
     public class EducationSection
     {
         public EducationData Valid            { get; set; } = new();

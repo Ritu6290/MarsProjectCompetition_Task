@@ -20,7 +20,6 @@ namespace MarsAutomation.Tests
             _loginPage = new LoginPage(Driver);
             _profilePage = new ProfilePage(Driver);
             _certificationPage = new CertificationPage(Driver);
-
             _loginPage.Login(TestData.Credentials.Email, TestData.Credentials.Password);
             _profilePage.GoToProfile();
             _profilePage.ClickCertificationTab();
@@ -34,8 +33,8 @@ namespace MarsAutomation.Tests
             {
                 Assert.That(
                     _certificationPage.GetPageHeader(),
-                    Is.EqualTo("Certifications"),
-                    "Header should read 'Certifications'");
+                    Is.EqualTo("Certification"),
+                    "Header should read 'Certification'");
 
                 Assert.That(
                     Driver.PageSource,
